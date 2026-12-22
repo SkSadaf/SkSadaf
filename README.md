@@ -1,43 +1,50 @@
-# Sadaf
 
-**AI/ML Engineer | LLMs, RAG, Agentic AI & Efficient ML Systems**
+<!-- Header -->
+<div align="center">
 
-I am an AI/ML Engineer working on applied AI systems, with interests in Large Language Models, Retrieval-Augmented Generation, agentic systems, and efficient machine learning.
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0:172554,100:334155&section=header" width="100%" />
 
-My work involves exploring and building LLM-based applications, retrieval pipelines, and AI systems, with a focus on their architecture, performance, and reliability.
+  # Sadaf
 
-## Education
+  **AI/ML Engineer · LLMs · RAG · Agentic AI · Efficient ML Systems**
 
-**University of Florida**  
-M.S. in Computer Science
+  Building intelligent and scalable AI systems.
 
-## Areas of Interest
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-334155?style=flat&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="YOUR_PORTFOLIO_URL">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-334155?style=flat&logo=googlechrome&logoColor=white" />
+  </a>
 
-- Large Language Models and Generative AI
-- Retrieval-Augmented Generation
-- Agentic AI and Multi-Agent Systems
-- LLM Evaluation and Reliability
-- Efficient LLM Inference and GPU Computing
-- High-Performance Machine Learning
+</div>
 
-## Experience
+---
 
-**AI/ML Engineer**
+### About
 
-Working on LLM-based applications, AI system architecture, retrieval pipelines, and applied machine learning.
+AI/ML Engineer with an M.S. from the University of Florida, working on LLM-based applications, retrieval systems, and applied machine learning.
 
-## Publications
+**Interests:** LLMs · RAG · AI Agents · LLM Evaluation · GPU Computing · High-Performance ML
 
-1. **A Hybrid Recommendation System Using Collaborative Filtering with Apache Spark in E-Commerce**  
-   IEEE ICDSNS 2024 · Sole Author · [DOI](https://doi.org/10.1109/ICDSNS62112.2024.10690922)
+### Tech Stack
 
-2. **Customer Segmentation**  
-   Springer ICCCE 2024 · Second Author and Corresponding Author
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />
+</p>
 
-## Technical Skills
+### Publications
 
-Python · PyTorch · Machine Learning · Deep Learning · LLMs · RAG · NLP · Docker · Git
+- [A Hybrid Recommendation System Using Collaborative Filtering with Apache Spark in E-Commerce](https://doi.org/10.1109/ICDSNS62112.2024.10690922) — IEEE ICDSNS 2024
+- Customer Segmentation — Springer ICCCE 2024
+- A Hybrid Algorithm Integration With Regression Methods for Face Recognition — IJCRT 2023
 
-## Contact
+---
 
-[LinkedIn](www.linkedin.com/in/sadafshaik) · [Portfolio]
+<div align="center">
+  <sub>Always learning, building, and exploring.</sub>
+</div>
