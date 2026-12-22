@@ -16,12 +16,10 @@
 <ellipse cx="1011" cy="162" rx="244" ry="188" fill="url(#blueGlow)"/>
 <rect width="1080" height="420" fill="url(#grid)"/>
 <rect x="18" y="20" width="665" height="142" fill="#161513" opacity=".045"/><rect x="16" y="16" width="665" height="142" fill="#ffffff" stroke="#d4d0c6" stroke-width="1"/>
-<rect x="38" y="53" width="12" height="12" fill="#059669"/><rect x="34" y="49" width="20" height="20" fill="#059669" opacity=".12"/>
-<text x="62" y="70" font-family="Space Grotesk, Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#161513" letter-spacing="-0.6">AI/ML Engineer</text>
+<text x="37" y="70" font-family="Space Grotesk, Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#161513" letter-spacing="-0.6">AI/ML Engineer</text>
 <text x="37" y="101" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#56534c">Building agentic systems, retrieval pipelines</text>
 <text x="37" y="127" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#56534c">and reliable, efficient AI systems.</text>
 <rect x="655" y="34" width="3" height="105" fill="url(#edge)"/>
-<g opacity=".55"><path d="M535 54h87v78h-87z M548 41h87v78h-87z M561 28h87v78h-87z" fill="none" stroke="url(#edge)" stroke-width="1.25"/><rect x="580" y="53" width="28" height="28" fill="url(#edge)" opacity=".18"/><rect x="589" y="62" width="10" height="10" fill="#0284c7"/></g>
 <rect x="697" y="20" width="369" height="142" fill="#161513" opacity=".045"/><rect x="695" y="16" width="369" height="142" fill="#ffffff" stroke="#d4d0c6" stroke-width="1"/>
 <rect x="695" y="16" width="369" height="142" fill="none" stroke="url(#edge)" stroke-width="2.2"/>
 <rect x="695" y="16" width="369" height="142" fill="none" stroke="#0284c7" stroke-width="3" stroke-dasharray="72 950" stroke-dashoffset="0" opacity=".85"><animate attributeName="stroke-dashoffset" from="0" to="-1022" dur="8s" repeatCount="indefinite"/></rect>
