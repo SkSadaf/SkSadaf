@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-dark.svg">
-  <img src="assets/profile-light.svg" width="100%" alt="Sadaf Shaik — AI/ML Engineer, University of Florida, technical interests and selected work">
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-dark.svg">
+  <img src="./profile-light.svg" width="100%" alt="Sadaf Shaik — AI/ML Engineer, University of Florida, technical interests and selected work">
 </picture>
 
 [Portfolio](https://portfolio-delta-steel-50fp9vw93b.vercel.app/) · [Repositories](https://github.com/SkSadaf?tab=repositories)
