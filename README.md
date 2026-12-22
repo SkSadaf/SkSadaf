@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./profile-light.svg">
-  <img src="./profile-light.svg" width="100%" alt="Sadaf Shaik — AI/ML Engineer, M.S. Computer Science, University of Florida; LLMs, RAG, agents, evaluation and efficient ML systems">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SkSadaf/SkSadaf/8f42b0a1627d849f0597c421eca16febedcbf048/profile-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SkSadaf/SkSadaf/8f42b0a1627d849f0597c421eca16febedcbf048/profile-light.svg">
+  <img src="https://raw.githubusercontent.com/SkSadaf/SkSadaf/8f42b0a1627d849f0597c421eca16febedcbf048/profile-light.svg" width="100%" alt="Sadaf Shaik — AI/ML Engineer, M.S. Computer Science, University of Florida; LLMs, RAG, agents, evaluation and efficient ML systems">
 </picture>
 
 [Portfolio](https://portfolio-delta-steel-50fp9vw93b.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/sadafshaik/) · [Repositories](https://github.com/SkSadaf?tab=repositories)
