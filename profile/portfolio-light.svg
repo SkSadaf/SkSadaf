@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="88" viewBox="0 0 360 88">
+<defs><linearGradient id="accent"><stop stop-color="#059669"/><stop offset="1" stop-color="#0284c7"/></linearGradient></defs>
+<rect width="360" height="88" fill="#f7f5ed"/>
+<rect x="16" y="10" width="338" height="68" fill="url(#accent)" stroke="#059669" stroke-width="2"/>
+<path transform="translate(40 30)" d="M2 4h24v20H2z M2 10h24 M6 7h2 M11 7h2 M10 17l-3 3 3 2 M18 17l3 3-3 2" fill="none" stroke="#fff" stroke-width="2"/>
+<text x="88" y="52" fill="#fff" font-family="IBM Plex Mono,Consolas,monospace" font-size="23" font-weight="700">Portfolio</text>
+<path transform="translate(312 36)" d="M0 16 16 0M2 0h14v14" fill="none" stroke="#fff" stroke-width="2.4"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="152" viewBox="0 0 1080 152">
+<defs><linearGradient id="accent"><stop stop-color="#10b981"/><stop offset="1" stop-color="#38bdf8"/></linearGradient></defs>
+<rect width="1080" height="152" fill="#09080d"/>
+<rect x="16" y="6" width="1048" height="140" fill="#151320" stroke="#444452" stroke-width="1.5"/>
+<path d="M16 6h112" stroke="#a78bfa" stroke-width="3"/>
+<rect x="40" y="32" width="10" height="10" fill="#a78bfa"/>
+<path d="M266 28v96" stroke="#444452" stroke-width="1.5"/>
+<text x="61" y="43" fill="#a78bfa" font-family="IBM Plex Mono,Consolas,monospace" font-size="16" font-weight="700">PUBLICATION 02</text>
+<text x="40" y="83" fill="#f5f4ef" font-family="Space Grotesk,Arial,Helvetica,sans-serif" font-size="22" font-weight="700">Springer ICCCE</text>
+<text x="40" y="113" fill="#b3b0bf" font-family="IBM Plex Mono,Consolas,monospace" font-size="18" font-weight="400">2024</text>
+<text x="294" y="68" fill="#f5f4ef" font-family="Space Grotesk,Arial,Helvetica,sans-serif" font-size="25" font-weight="700">Customer Segmentation</text>
+<text x="294" y="103" fill="#b3b0bf" font-family="Space Grotesk,Arial,Helvetica,sans-serif" font-size="20" font-weight="400">Second and corresponding author</text>
+
+</svg>
