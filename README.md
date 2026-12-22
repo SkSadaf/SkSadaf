@@ -1,50 +1,49 @@
 
-<!-- Header -->
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=110&color=gradient&customColorList=6,12,20&text=Sadaf%20Shaik&fontSize=38&fontColor=243447&fontAlignY=48&desc=AI%2FML%20Engineer%20%7C%20LLMs%20%7C%20RAG%20%7C%20Agentic%20Systems&descSize=13&descAlignY=75" width="100%" />
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0:172554,100:334155&section=header" width="100%" />
-
-  # Sadaf
-
-  **AI/ML Engineer · LLMs · RAG · Agentic AI · Efficient ML Systems**
-
-  Building intelligent and scalable AI systems.
-
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-334155?style=flat&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="YOUR_PORTFOLIO_URL">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-334155?style=flat&logo=googlechrome&logoColor=white" />
-  </a>
-
+  <p>
+    <a href="https://portfolio-delta-steel-50fp9vw93b.vercel.app/">Portfolio</a>
+    &nbsp; · &nbsp;
+    <a href="YOUR_LINKEDIN_URL">LinkedIn</a>
+    &nbsp; · &nbsp;
+    <a href="https://github.com/SkSadaf">GitHub</a>
+  </p>
 </div>
 
 ---
 
-### About
+### 01 / About
 
-AI/ML Engineer with an M.S. from the University of Florida, working on LLM-based applications, retrieval systems, and applied machine learning.
+AI/ML Engineer building agentic systems, RAG pipelines, and full-stack AI products. M.S. in Computer Science from the University of Florida.
 
-**Interests:** LLMs · RAG · AI Agents · LLM Evaluation · GPU Computing · High-Performance ML
+Interested in developing reliable, scalable, and efficient AI systems.
 
-### Tech Stack
+### 02 / Areas of Interest
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />
-</p>
+`LLMs` `RAG` `Agentic AI` `LLM Evaluation` `GPU Computing` `High-Performance ML`
 
-### Publications
+### 03 / Selected Work
 
-- [A Hybrid Recommendation System Using Collaborative Filtering with Apache Spark in E-Commerce](https://doi.org/10.1109/ICDSNS62112.2024.10690922) — IEEE ICDSNS 2024
-- Customer Segmentation — Springer ICCCE 2024
-- A Hybrid Algorithm Integration With Regression Methods for Face Recognition — IJCRT 2023
+- **MedMACs** — Multi-agent clinical triage assistant.
+- **PeerLens** — AI-assisted research idea evaluation.
+- **EduAId** — RAG-powered eLearning platform.
+- **Disaster Preparedness Assessment** — AI-powered community readiness assessment.
+
+[Explore all projects →](https://github.com/SkSadaf?tab=repositories)
+
+### 04 / Publications
+
+- [A Hybrid Recommendation System Using Collaborative Filtering with Apache Spark in E-Commerce](https://doi.org/10.1109/ICDSNS62112.2024.10690922) · IEEE ICDSNS 2024
+- Customer Segmentation · Springer ICCCE 2024
+- A Hybrid Algorithm Integration With Regression Methods for Face Recognition · IJCRT 2023
+
+### 05 / Education
+
+**M.S. in Computer Science** · University of Florida
 
 ---
 
 <div align="center">
-  <sub>Always learning, building, and exploring.</sub>
+  <sub>Building, experimenting, and learning.</sub>
 </div>
