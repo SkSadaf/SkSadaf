@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="420" viewBox="0 0 1080 420" role="img" aria-labelledby="title desc">
-<title id="title">Sadaf Shaik — AI/ML Engineer</title>
+<title id="title">AI/ML Engineer</title>
 <desc id="desc">University of Florida MS Computer Science, 3.84 GPA. LLMs, retrieval, agents, evaluation, GPU computing and efficient ML. Two publications. Toolkit: Python, PyTorch, LangGraph, Docker, Linux, Git and Hugging Face.</desc>
 <defs>
   <linearGradient id="edge" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#10b981"/><stop offset=".48" stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
