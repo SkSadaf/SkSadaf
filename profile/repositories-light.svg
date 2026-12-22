@@ -3,6 +3,6 @@
 <rect width="360" height="88" fill="#f7f5ed"/>
 <rect x="6" y="10" width="338" height="68" fill="#ffffff" stroke="#d4d0c6" stroke-width="2"/>
 <path transform="translate(30 30)" d="M5 22V5q0-2 3-2h15v19H8q-3 0-3 2t3 2h15 M10 3v11l3-2 3 2V3" fill="none" stroke="#161513" stroke-width="2"/>
-<text x="78" y="52" fill="#161513" font-family="IBM Plex Mono,Consolas,monospace" font-size="23" font-weight="700">Repositories</text>
+<text x="78" y="52" fill="#161513" font-family="IBM Plex Mono,Consolas,monospace" font-size="21" font-weight="700">Repositories</text>
 <path transform="translate(302 36)" d="M0 16 16 0M2 0h14v14" fill="none" stroke="#161513" stroke-width="2.4"/>
 </svg>
