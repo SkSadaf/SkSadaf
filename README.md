@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SkSadaf/SkSadaf/5357ff690b3bbbd06dbafa786abea0878ff6e6c9/profile-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SkSadaf/SkSadaf/5357ff690b3bbbd06dbafa786abea0878ff6e6c9/profile-light.svg">
-  <img src="https://raw.githubusercontent.com/SkSadaf/SkSadaf/5357ff690b3bbbd06dbafa786abea0878ff6e6c9/profile-light.svg" width="100%" alt="AI/ML Engineer, M.S. Computer Science, University of Florida; LLMs, RAG, agents, evaluation and efficient ML systems">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SkSadaf/SkSadaf/b4f06f34b0ea33d3a4d8381fe0b60fa05d1d4d59/profile-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SkSadaf/SkSadaf/b4f06f34b0ea33d3a4d8381fe0b60fa05d1d4d59/profile-light.svg">
+  <img src="https://raw.githubusercontent.com/SkSadaf/SkSadaf/b4f06f34b0ea33d3a4d8381fe0b60fa05d1d4d59/profile-light.svg" width="100%" alt="AI/ML Engineer, M.S. Computer Science, University of Florida; LLMs, RAG, agents, evaluation and efficient ML systems">
 </picture>
 
 <p align="center">
